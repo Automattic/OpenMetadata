@@ -254,7 +254,7 @@
     "tailwindcss": "^4.1.18",
     "tailwindcss-animate": "^1.0.7",
     "tailwindcss-react-aria-components": "^2.0.1",
-    "terser": "^5.43.1",
+    "terser": "^5.51.3",
     "ts-jest": "^29.1.2",
     "tslib": "^2.4.1",
     "typescript": "^5.0.0",
